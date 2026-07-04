@@ -1,0 +1,15 @@
+2026-07-04 23:12:48 | INFO | Starting LIMIT order
+
+Request:
+Symbol      : BTCUSDT
+Side        : SELL
+Type        : LIMIT
+Quantity    : 0.001
+Price       : 65000
+
+Response:
+HTTP Status : 401
+Error Code  : -2015
+Message     : Invalid API-key, IP, or permissions for action
+
+Order execution failed.

@@ -1,0 +1,14 @@
+2026-07-04 23:10:15 | INFO | Starting MARKET order
+
+Request:
+Symbol      : BTCUSDT
+Side        : BUY
+Type        : MARKET
+Quantity    : 0.001
+
+Response:
+HTTP Status : 401
+Error Code  : -2015
+Message     : Invalid API-key, IP, or permissions for action
+
+Order execution failed.
